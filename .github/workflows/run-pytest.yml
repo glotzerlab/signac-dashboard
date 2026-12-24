@@ -46,7 +46,7 @@ jobs:
     - name: Test with pytest
       run: |
         pytest --cov=signac_dashboard --cov-config=pyproject.toml --cov-report=xml tests/ -v
-    - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
+    - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7
 
   # This job is used to provide a single requirement for branch merge conditions.
   tests_complete:
